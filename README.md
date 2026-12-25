@@ -1,6 +1,12 @@
 # dashboard-indikator-sdgs
 
+![Language](https://img.shields.io/badge/Language-HTML-E34F26?style=flat-square)
+![Category](https://img.shields.io/badge/Domain-Lingkungan%20%26%20Sampah-14B8A6?style=flat-square)
+![Portfolio](https://img.shields.io/badge/Portfolio-Indonesia%20Applied%20Math-0F172A?style=flat-square)
+
 Dashboard indikator SDGs: skor indikator terhadap target 2030, SDG Index komposit per provinsi, tren 2019-2023, grafik statis, dan dashboard interaktif Flask + Plotly.
+
+![Preview dashboard-indikator-sdgs](assets/preview.png)
 
 ## Struktur Proyek
 
@@ -38,3 +44,7 @@ dsb.) dengan skema kolom yang sama.
 ## Lisensi
 
 MIT
+
+---
+
+> Bagian dari portofolio **100 Proyek Matematika Terapan & Pemodelan Data Indonesia** oleh [@Anggass-piw](https://github.com/Anggass-piw).
